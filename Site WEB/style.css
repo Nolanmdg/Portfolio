@@ -1,0 +1,509 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+    font-family: "Roboto Mono", Helvetica, sans-serif;
+    color: #C4CEDC;
+    background:
+        radial-gradient(
+            ellipse at 15% 15%,
+            rgba(30, 85, 135, 0.35),
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 85% 10%,
+            rgba(0, 115, 145, 0.22),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 50% 70%,
+            rgba(20, 65, 110, 0.20),
+            transparent 55%
+        ),
+        #0D1728;
+    margin: 0;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Menu */
+header {
+    background-color: #090e1c;
+    padding: 1rem 2rem;
+    border-bottom: 2px solid #222D40;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Liens dans la navbar */
+nav a {
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s ease;
+
+}
+
+nav a:hover {
+    color: #101D32;
+    background-color: #64B5F6;
+}
+
+#liensNav {
+    display: flex;
+    gap: 1rem;
+}
+
+#liensReseaux {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.lienSocial {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.lienSocial img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+#menuBurger {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    color: white;
+    cursor: pointer;
+}
+
+#menuBurger:hover {
+    opacity: 1;
+    color: white;
+}
+
+/* Main */
+main {
+    width: 80%;
+    max-width: 1400px;
+    margin: 2rem auto;
+
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #64B5F6;
+    margin-top: 12px;
+    border-radius: 2px;
+}
+
+#contenuPrincipal {
+    padding: 0 1.5rem;
+    gap: 1.5rem;
+
+    display: grid;
+}
+
+iframe {
+    width: 100%;
+    height: 100vh;
+    border: none;
+    border-radius: 12px;
+}
+
+#aPropos, section, #contact {
+    background-color: #0B1625;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 2px solid #222D40;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+section, article {
+    scroll-margin-top: 150px;
+}
+
+#competences ul, #parcours ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.listeFormations {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.listeFormations li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background-color: #142742;
+    border-left: 4px solid #168AAD;
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+}
+
+.listeFormations h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+}
+
+.listeFormations p {
+    margin: 0;
+    font-size: 14px;
+}
+
+#lettreCv{
+    gap: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#lettreCv p {
+    text-align: justify;
+    hyphens: auto;
+}
+
+#lettreCv a {
+    display: block;
+    width: fit-content;
+    margin: 2rem auto;
+}
+
+.competences {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.competences span {
+    background-color: #168AAD;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+footer {
+    color: white;
+    background-color: #090e1c;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 2px solid #222D40;
+
+    padding: 1.5rem;
+    margin-top: auto;
+}
+
+form {
+    margin: 2rem auto;
+    padding-right: 1rem;
+}
+
+#contact {
+    max-width: 800px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+#contact h2 {
+    margin: 0;
+    text-align: left;
+}
+
+input, textarea, select {
+    margin-bottom: 1rem;
+    width: 100%;
+    padding: 0.7rem;
+    resize: none;
+    box-sizing: border-box;
+    background-color: #000;
+
+    border: 2px solid #336a7a;
+    border-radius: 10px;
+    color: #C4CEDC;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #40c4c9;
+}
+
+.etoileFormulaire {
+    color: #fc4e4e;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+button, .PDFdownload {
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #2DD4BF;
+    color: white;
+    text-decoration: none;
+}
+
+button:hover, .PDFdownload:hover {
+    opacity: 0.85;
+    color: white;
+}
+
+.grille {
+    gap: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: auto;
+}
+
+/* Carte individuelle d'un étudiant */
+.carte {
+    background-color: #142742;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.carte a {
+    display: inline-block;
+    margin-top: auto;
+    align-self: center;
+}
+
+.carte:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(160, 160, 160, 0.8);
+    position: relative;
+    z-index: 1;
+}
+
+.image-container {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+/* Style de la photo par défaut */
+.image-container img {
+    width: 100%;
+    height: 100%;
+    border-radius: 5%;
+    display: block;
+    border: 4px solid transparent; /* Bordure transparente par défaut */
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+/* Informations textuelles */
+.infos {
+    margin-top: 10px;
+    font-size: 14px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.infos h3 {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.infos p {
+    margin: 4px 0;
+}
+
+.listeVeille {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sujetVeille {
+    background-color: #142742;
+    border-left: 4px solid #168AAD;
+    border-radius: 8px;
+}
+
+.sujetVeille summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    list-style: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.sujetVeille summary::-webkit-details-marker {
+    display: none;
+}
+
+.sujetVeille summary::before {
+    content: "▸";
+    color: #64B5F6;
+    transition: transform 0.3s ease;
+}
+
+.sujetVeille[open] summary::before {
+    transform: rotate(90deg);
+}
+
+.titreSujet {
+    flex: 1;
+}
+
+.nbArticles {
+    background-color: #168AAD;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+.contenuSujet {
+    padding: 0 1.5rem 1.5rem;
+}
+
+.descriptionSujet {
+    margin: 0 0 1rem;
+    font-size: 14px;
+}
+
+.listeArticles {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.listeArticles li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background-color: #0B1625;
+    border-radius: 8px;
+    padding: 0.8rem 1.2rem;
+}
+
+.listeArticles h4 {
+    margin: 0 0 4px;
+    font-size: 15px;
+}
+
+.listeArticles p {
+    margin: 0;
+    font-size: 13px;
+}
+
+@media (max-width: 1500px) {
+    #lettreCv {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 970px) {
+    main {
+        margin: auto;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    #lienLogo {
+        margin-right: auto;
+    }
+
+    #menuBurger {
+        display: block;
+    }
+
+    #liensNav, #liensReseaux {
+        display: none;
+        gap: 1rem;
+    }
+
+    #liensNav {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    #liensReseaux {
+        flex-direction: row;
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Menu visible quand active est ajoutée */
+    #liensNav.active, #liensReseaux.active {
+        display: flex;
+    }
+
+    .grille {
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .listeFormations li {
+        flex-wrap: wrap;
+    }
+}
