@@ -32,7 +32,7 @@ let listeTps = [
             "Sécurisation",
             "Maintenance système"
         ],
-        lienTp: "./pdfs/TP02_Parametrages_Windows.pdf"
+        lienTp: "./pdfs/tp02_parametrages_windows.pdf"
     },
     {
         photo: "./logosTps/logoReseau.png",
