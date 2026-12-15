@@ -22,7 +22,6 @@
                 <a href="#projets">Projets</a>
                 <a href="#veille">Veille</a>
                 <a href="#contact">Contact</a>
-                <a href="#documents">Documents</a>
             </div>
 
             <div id="liensReseaux">
@@ -171,21 +170,29 @@
 
                 <!-- h2{Contact} crée ça -->
                 <h2>Contact</h2>
-                <form action="" method="post">
+                <form action="https://formspree.io/f/maejjpnd" method="post">
 
-                    <label for="prenom">Prénom <span class="etoileFormulaire">*</span> :</label>
-                    <input type="text" id="prenom" name="prenom" placeholder="Saisir votre prénom" required>
+                    <label for="prenom">
+                        Prénom <span class="etoileFormulaire">*</span> :
+                        <input type="text" id="prenom" name="prenom" placeholder="Saisir votre prénom" required>
+                    </label>
 
-                    <label for="nom">Nom <span class="etoileFormulaire">*</span> :</label>
-                    <input type="text" id="nom" name="nom" placeholder="Saisir votre nom" required>
+                    <label for="nom">
+                        Nom <span class="etoileFormulaire">*</span> :
+                        <input type="text" id="nom" name="nom" placeholder="Saisir votre nom" required>
+                    </label>
 
 
-                    <label for="email">Email <span class="etoileFormulaire">*</span> :</label>
-                    <input type="email" id="email" name="email" placeholder="Saisir votre adresse e-mail" required>
+                    <label for="email">
+                        Email <span class="etoileFormulaire">*</span> :
+                        <input type="email" id="email" name="email" placeholder="Saisir votre adresse e-mail" required>
+                    </label>
 
 
-                    <label for="message">Message <span class="etoileFormulaire">*</span> :</label>
-                    <textarea id="message" name="message" rows="8" required></textarea>
+                    <label for="message">
+                        Message <span class="etoileFormulaire">*</span> :
+                        <textarea id="message" name="message" rows="8" required></textarea>
+                    </label>
 
 
                     <label for="sujet">Sujet :</label>
@@ -197,20 +204,21 @@
 
 
                     <!-- cgu : conditions générales d'utilisation -->
-                    <label>
-                        <input type="checkbox" id="cgu" name="cgu">
+                    <label class="choix">
+                        <input type="checkbox" id="cgu" name="cgu" required>
                         J'accepte les conditions générales d'utilisation
                     </label>
 
 
                     <p>Disponibilité :</p>
-                    <label><input type="radio" name="dispo" value="oui">Disponible immédiatement</label>
-                    <label><input type="radio" name="dispo" value="non">Non disponible</label>
+                    <label class="choix"><input type="radio" name="dispo" value="oui">Disponible immédiatement</label>
+                    <label class="choix"><input type="radio" name="dispo" value="non">Non disponible</label>
 
 
-                    <button type="submit">Envoyer</button>
-                    <button type="reset">Annuler</button>
-
+                    <div id="boutonsForm">
+                        <button type="submit">Envoyer</button>
+                        <button type="reset">Annuler</button>
+                    </div>
                 </form>
             </section>
         </div>

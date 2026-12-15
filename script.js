@@ -115,7 +115,7 @@ function afficherCartes(liste, idConteneur) {
             `;
         } else {
 
-            // Création du code HTML de la carte
+            // Création du code HTML du tp/projet
             contenu += `
                 <div class="carte">
                     <div class="image-container">
@@ -141,6 +141,27 @@ function afficherCartes(liste, idConteneur) {
 
     conteneur.innerHTML = contenu;
 }   
+
+// Retour sur la page après l'envoi sur le formulaire de contact
+const formulaire = document.querySelector("#contact form");
+const retour = document.getElementById("retourForm");
+
+formulaire.addEventListener("submit", async function(e) {
+    e.preventDefault(); // empêche le rechargement de la page
+
+    const reponse = await fetch(formulaire.action, {
+        method: "POST",
+        body: new FormData(formulaire),
+        headers: { "Accept": "application/json" }
+    });
+
+    if (reponse.ok) {
+        retour.textContent = "Message envoyé, merci !";
+        formulaire.reset();
+    } else {
+        retour.textContent = "Erreur lors de l'envoi, réessaie plus tard.";
+    }
+});
 
 // Premier affichage au chargement de la page
 afficherCartes(listeFormations, "grille-formations");

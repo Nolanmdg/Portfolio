@@ -220,76 +220,6 @@ section, article {
     font-size: 12px;
 }
 
-footer {
-    color: white;
-    background-color: #090e1c;
-    text-align: center;
-    font-size: 0.9rem;
-    border-top: 2px solid #222D40;
-
-    padding: 1.5rem;
-    margin-top: auto;
-}
-
-form {
-    margin: 2rem auto;
-    padding-right: 1rem;
-}
-
-#contact {
-    max-width: 800px;
-    width: 100%;
-    box-sizing: border-box;
-    margin: auto;
-}
-
-#contact h2 {
-    margin: 0;
-    text-align: left;
-}
-
-input, textarea, select {
-    margin-bottom: 1rem;
-    width: 100%;
-    padding: 0.7rem;
-    resize: none;
-    box-sizing: border-box;
-    background-color: #000;
-
-    border: 2px solid #336a7a;
-    border-radius: 10px;
-    color: #C4CEDC;
-}
-
-input:focus, textarea:focus, select:focus {
-    outline: none;
-    border-color: #40c4c9;
-}
-
-.etoileFormulaire {
-    color: #fc4e4e;
-}
-
-label {
-    display: block;
-    margin-bottom: 0.4rem;
-}
-
-button, .PDFdownload {
-    padding: 0.7rem 1.2rem;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    background-color: #2DD4BF;
-    color: white;
-    text-decoration: none;
-}
-
-button:hover, .PDFdownload:hover {
-    opacity: 0.85;
-    color: white;
-}
-
 .grille {
     gap: 1rem;
     display: grid;
@@ -449,6 +379,96 @@ button:hover, .PDFdownload:hover {
 .listeArticles p {
     margin: 0;
     font-size: 13px;
+}
+
+form {
+    margin: 2rem auto 0;
+    padding-right: 1rem;
+}
+
+#contact {
+    max-width: 800px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+#contact h2 {
+    margin: 0;
+    text-align: left;
+}
+
+input, textarea, select {
+    margin-bottom: 1rem;
+    width: 100%;
+    padding: 0.7rem;
+    resize: none;
+    box-sizing: border-box;
+    background-color: #000;
+
+    border: 2px solid #336a7a;
+    border-radius: 10px;
+    color: #C4CEDC;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #40c4c9;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.etoileFormulaire {
+    color: #fc4e4e;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.choix { 
+    display: flex; 
+    align-items: center;
+    gap: 0.5rem; 
+    margin-bottom: 0.6rem; 
+    cursor: pointer; 
+}
+
+button, .PDFdownload {
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #2DD4BF;
+    color: white;
+    text-decoration: none;
+}
+
+#boutonsForm {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+button:hover, .PDFdownload:hover {
+    opacity: 0.85;
+    color: white;
+}
+
+footer {
+    color: white;
+    background-color: #090e1c;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 2px solid #222D40;
+
+    padding: 1.5rem;
+    margin-top: auto;
 }
 
 @media (max-width: 1500px) {
