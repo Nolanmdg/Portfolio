@@ -20,7 +20,7 @@ let listeTps = [
             "Gestion des permissions",
             "Multiboot"
         ],
-        lienTp: "./pdfs/TP01_VirtualBox.pdf"
+        lienTp: "./pdfs/tp01_virtualbox.pdf"
     },
     {
         photo: "./logosTps/logoWindows.png",
